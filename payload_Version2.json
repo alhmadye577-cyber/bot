@@ -1,0 +1,8 @@
+{
+  "use.rname": "test_user",
+  "action": "ping",
+  "timestamp": "2025-12-23T00:00:00Z",
+  "data": {
+    "message": "This is a harmless test payload"
+  }
+}
